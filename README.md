@@ -1,4 +1,4 @@
-# Agent research harness
+# China research
 
 A small loop in which teams of Codex agents look for something, check it and improve from round to round.
 It contains no data, sources or subject matter: you supply the goal.
