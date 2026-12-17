@@ -1,0 +1,23 @@
+[connector]
+port = 3917
+
+[engine.default]
+model = "gpt-6.2-sol"
+effort = "high"
+timeout_min = 25
+
+[engine.scout]          # broad and cheap
+model = "gpt-6-luna"
+
+[engine.triage]
+effort = "medium"
+
+[team]
+scouts = 6              # scouts per round, one angle each
+parallel = 3            # scouts running at once
+picks = 5               # leads the triage may pursue
+visit_cap = 2           # rounds that may work on one lead before it closes
+
+[receipts]
+min_checks = 3          # performed checks needed to accept a verified lead
+min_kinds = 2           # different kinds of check among them

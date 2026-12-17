@@ -1,0 +1,7 @@
+# Copy to focus.toml (ignored by git) and fill in.
+goal = "What the agents should find, and what counts as a good result."
+rules = "No logins, CAPTCHA solving, paywall circumvention or pirate copies. Respect each site's terms."
+angles = [
+  "First place or method to search",
+  "Second place or method to search",
+]

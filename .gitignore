@@ -1,0 +1,10 @@
+.token*
+.env*
+.venv/
+__pycache__/
+.DS_Store
+focus.toml
+runs/*
+!runs/.gitkeep
+state/*
+!state/.gitkeep
